@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="p-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1527"/>
+      <stop offset="100%" stop-color="#050b14"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#p-bg)"/>
+  <text x="80" y="90" fill="#f8fafc" font-family="Inter, Arial" font-size="32" font-weight="600">Posts &amp; Analysis</text>
+  <text x="80" y="125" fill="#cbd5f5" font-family="Inter, Arial" font-size="16">Queue, quotas, and performance feedback in one view.</text>
+
+  <rect x="80" y="150" width="1040" height="90" rx="18" fill="#111c33" stroke="#1e2e54" stroke-width="2"/>
+  <text x="110" y="198" fill="#f8fafc" font-family="Inter, Arial" font-size="18" font-weight="600">Quota</text>
+  <text x="200" y="198" fill="#7dd3fc" font-family="Inter, Arial" font-size="18" font-weight="700">Daily left: 3</text>
+  <text x="380" y="198" fill="#a5b4fc" font-family="Inter, Arial" font-size="18" font-weight="700">Monthly left: 27</text>
+  <text x="600" y="198" fill="#cbd5f5" font-family="Inter, Arial" font-size="16">Next slot · Sep 17, 3:00 PM</text>
+
+  <rect x="80" y="260" width="520" height="360" rx="18" fill="#111c33" stroke="#1e2e54" stroke-width="2"/>
+  <text x="110" y="300" fill="#f8fafc" font-family="Inter, Arial" font-size="20" font-weight="600">Approval Queue</text>
+  <rect x="110" y="320" width="460" height="90" rx="12" fill="#0f172a" stroke="#273962" stroke-width="1"/>
+  <text x="130" y="350" fill="#f8fafc" font-family="Inter, Arial" font-size="15">Thread · Score 82 — Table turn time ↓9%</text>
+  <rect x="110" y="420" width="200" height="40" rx="12" fill="#1f6cff"/>
+  <text x="160" y="447" fill="#fff" font-family="Inter, Arial" font-size="15" font-weight="600">Run promotion now</text>
+  <rect x="330" y="420" width="140" height="40" rx="12" fill="#273962"/>
+  <text x="360" y="447" fill="#f8fafc" font-family="Inter, Arial" font-size="15">Mark posted</text>
+
+  <rect x="620" y="260" width="500" height="170" rx="18" fill="#111c33" stroke="#1e2e54" stroke-width="2"/>
+  <text x="650" y="300" fill="#f8fafc" font-family="Inter, Arial" font-size="20" font-weight="600">Manual logging</text>
+  <text x="650" y="340" fill="#cbd5f5" font-family="Inter, Arial" font-size="16">Paste post URL + metrics to enrich analytics instantly.</text>
+
+  <rect x="620" y="450" width="500" height="170" rx="18" fill="#111c33" stroke="#1e2e54" stroke-width="2"/>
+  <text x="650" y="490" fill="#f8fafc" font-family="Inter, Arial" font-size="20" font-weight="600">Weekly Wins</text>
+  <text x="650" y="525" fill="#a5b4fc" font-family="Inter, Arial" font-size="16">Top hook: Menu cut to 8 items</text>
+  <text x="650" y="555" fill="#7dd3fc" font-family="Inter, Arial" font-size="16">Best window: Tue 3 PM</text>
+</svg>
